@@ -1,0 +1,12 @@
+body {
+    min-height: 100vh;
+}
+
+.card {
+    border-radius: 1rem;
+}
+
+.progress {
+    height: 0.65rem;
+    border-radius: 999px;
+}
